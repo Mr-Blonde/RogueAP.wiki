@@ -17,6 +17,9 @@ After everything is setup, clone this github repo and open RogueAP.ino. After op
 ## Configuration
 * Connect to the RogueAP _(default SSID: Free_Wifi)_
 * Open configuration page: http://**config.org**/config _(note: config.org is the default setting. In case you changed it, you have to use your newly set configuration domain)_
+* Now, sit back and be patient
+* Retrieve the logfile with this URL: http://**config.org**/logfile.txt
+(NOTE: each restart of the device will add `--- restart ---` to the logfile. This lets you better keep track of when someone clicked on the submit button)
 
 ## Portals
 Several different portals can be stored in the flash. You can select the current active portal via the configuration page.
@@ -36,3 +39,13 @@ For your convenience, there is a version of bootstrap (version 4.0 - bootstrap.m
 `<script src="bootstrap.min.js"></script>`
 
 The firmware will serve the appropriate files upon request. Please note, though, that including bootstrap will significantly slow down the response time of your portal!
+
+### DISCLAIMER
+```
+This software is for educational and research purposes only.
+
+Do not attempt to violate the law with anything contained here. If this is your intention,
+then LEAVE NOW! The authors of this software, or anyone else affiliated in any way, is going
+to accept responsibility for your actions. We do NOT promote Hacking! We are documenting the
+way hackers steal and perform activities. So it can be useful to Protect yourself.
+```
