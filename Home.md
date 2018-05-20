@@ -22,13 +22,13 @@ After everything is setup, clone this github repo and open RogueAP.ino. After op
 Several different portals can be stored in the flash. You can select the current active portal via the configuration page.
 
 ### Included:
-* Template - Bare minimum, shows the mechanisms behind. Use as a starting point
-* Default demo page - For demonstration purposes
+* _Template_ - Bare minimum, shows the mechanisms behind. Use as a starting point
+* _Default demo page_ - For demonstration purposes
 
 ### Build your own
 Use your social engineering skills to construct a more delicious honey trap...
 
-Check the included template.html and base your portal on it. Make sure, it only consists of a single HTML file. Include CSS and IMAGES into the HTML file. CSS stuff between <style> </style> tags in the head and IMAGES as base64 in the <img> tag.
+Check the included template.html and base your portal on it. Make sure, it only consists of a single HTML file. Include CSS and IMAGES into the HTML file. CSS stuff between <style> </style> tags in the head and IMAGES as base64 in the <img> tag ([more info and converter here](https://www.base64-image.de/tutorial)).
 
 For your convenience, there is a version of bootstrap (version 4.0 - bootstrap.min.css, bootstrap.min.js, jquery.min.js) included with the firmware. In your HTML file, reference it as
 `<link rel="stylesheet" href="bootstrap.min.css" />`
