@@ -4,7 +4,7 @@
 ## # Hardware
 Any ESP32 based board should do. Tested on [Wemos LOLIN32 Lite](https://wiki.wemos.cc/products:lolin32:lolin32_lite) (now retired).
 
-![](https://pasteboard.co/Hm3TGLC.jpg)
+![](https://i.paste.pics/34bbada6f6581ea72574fe52b1437838.png)
 
 ## Installation
 1. use [Arduino IDE](https://www.arduino.cc/en/Main/Software)
