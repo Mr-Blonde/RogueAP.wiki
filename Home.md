@@ -4,8 +4,15 @@
 ## # Hardware
 Any ESP32 based board should do. Tested on [Wemos LOLIN32 Lite](https://wiki.wemos.cc/products:lolin32:lolin32_lite) (now retired).
 
+![](https://pasteboard.co/Hm3TGLC.jpg)
 
 ## Installation
+1. use [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+2. install ESP32 Arduino core SDK ([as described here](https://github.com/espressif/arduino-esp32#installation-instructions))
+3. install [ESP32Webserver library](https://github.com/nhatuan84/esp32-webserver/tree/master/ESP32WebServer)
+4. (optional) install [ESP32 sketch data uploader](https://github.com/me-no-dev/arduino-esp32fs-plugin) (can also be done directly by esptool included in the ESP32 Arduino core SDK)
+
+After everything is setup, clone this github repo and open RogueAP.ino. After opening it, make sure to select your ESP32 board in the Arduino IDE Tools menu. Next you need to upload the flash content which is stored in the `data/` subfolder. The easy way is to use the plugin (step 4) by selecting "ESP32 Sketch Data Uploader" from within the Arduino IDE (again Tools menu). Otherwise you have to use mkspiffs und esptool.py manually. Finally, compile and upload the sketch.
 
 ## Configuration
 * Connect to the RogueAP _(default SSID: Free_Wifi)_
